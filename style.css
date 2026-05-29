@@ -1,0 +1,158 @@
+*{
+    margin: 0;
+    font-family: sans-serif;
+}
+body{margin: 0 auto; width: 80%;}
+.a1{
+    text-decoration: none;
+    color: #222222;
+    font-size: 16px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+.p1{
+    color: #222222;
+    font-weight: 600;
+    font-size: 16px;
+}
+.butttonn{
+    border-radius: 35px;
+    border: 1px solid #999999;
+    color: #100f2e;
+    padding: 15 25;
+}
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 50px 0px;
+}
+.nav1{
+    border-radius: 16px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+.h1{
+    font-size: 40px;
+    font-weight: 600;
+    margin-top: 60px;
+}
+.p4{
+   color: #555555;
+    margin-bottom: 40px;
+}
+.img5{
+    background-image: url(./image./hotell.jpg);
+}
+.h6{
+    font-size: 20px;
+}
+.p2{
+    font-size: 16px;
+    color: #555555;
+}
+.div3{
+    width: 20%;
+    text-align: center;
+}
+.div4ik{
+    display: flex;
+    margin-bottom: 60px;
+}
+.h2{
+    font-size: 40px;
+    font-weight: 600;
+}
+.p3{
+    color: #555555;
+     font-size: 16px;
+}
+.p5{
+    font-weight: 700;
+    font-size: 30;
+}
+.p6{
+   color: #555555;  
+}
+.div1{
+    display: flex;
+    gap: 20px;
+}
+.navbossvnature{
+    display: flex;
+    gap: 50px;
+}
+.btton{
+    background-color: #3771c8;
+    padding: 16px 32px;
+    border-radius: 8px;
+    color: #ffffff;
+    border: 1px solid #3771c8;
+
+}
+.yyy{
+    border-radius: 16px;
+}
+.display{
+    display: flex;
+    gap: 120px;
+    text-align: center;
+}
+.gggg{
+    border-radius: 97px;
+}
+.em{
+    font-size: 30px;
+    font-weight: 300;
+}
+.divvnature{
+    width: 40%;
+    text-align: center;
+    background-color: #f9d15c;
+    align-items: center;
+}
+.nav0{
+    display: flex;
+    gap: 30px; 
+}
+.h9{
+    font-size: 40px;
+    font-weight: 600;
+    color: #000000;
+}
+.p8{
+    font-size: 16px;
+    color: #555555;
+}
+.tytyl{
+    border: 1px solid #e8e8e8;
+    border-radius: 8px;
+    font-size: 16px;
+    color: #555555;
+}
+.f0{
+     border-radius: 8px;
+     font-size: 16px;
+}
+.sivc{
+    display: flex;
+    gap: 20px;
+}
+.p7{
+    font-size: 20px;
+    font-weight: 600;
+}
+.spanik{
+    font-weight: 600;
+    color: #3771c8;
+    font-size: 20px;
+}
+.p9{
+    color: #555555;
+}
