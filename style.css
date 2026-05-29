@@ -33,10 +33,7 @@ header{
 }
 .nav1{
     border-radius: 16px;
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    justify-content: center;
+   
 }
 .h1{
     font-size: 40px;
@@ -154,5 +151,39 @@ header{
     font-size: 20px;
 }
 .p9{
+    color: #555555;
+}
+.bton{
+    border: 1px solid #3771c8;
+    border-radius: 4px;
+    background-color: #3771c8;
+    color: #ffffff;  
+}
+.diwwv{
+    display: flex;
+    gap: 200px;
+}
+.ctalv{
+    width: 38.6%;
+}
+.navblyaty{
+    border: 1px solid #e8e8e8;
+    width: 38.6%;
+    border-radius: 16px;
+    box-shadow: 0 0 5px #999999;
+}
+.imgp{
+    border-radius: 16px;
+}
+.navflex{
+    display: flex;
+    gap: 30px;
+}
+.f{
+    font-size: 40px;
+    font-weight: 600;
+}
+.p10{
+    font-size: 16px;
     color: #555555;
 }
